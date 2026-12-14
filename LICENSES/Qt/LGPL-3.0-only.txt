@@ -1,0 +1,8 @@
+GNU LESSER GENERAL PUBLIC LICENSE
+Version 3, 29 June 2007
+
+Copyright (C) 2007 Free Software Foundation, Inc.
+Everyone is permitted to copy and distribute verbatim copies of this license document, but changing it is not allowed.
+
+This is the GNU Lesser General Public License version 3. See the complete official text:
+https://www.gnu.org/licenses/lgpl-3.0.txt
