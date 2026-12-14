@@ -1,8 +1,9 @@
-GNU GENERAL PUBLIC LICENSE
-Version 2, June 1991
+Official GNU GPLv2 full text
 
-Copyright (C) 1989, 1991 Free Software Foundation, Inc.
-Everyone is permitted to copy and distribute verbatim copies of this license document, but changing it is not allowed.
+The complete license text is supplied in the matching Qt / Qt for Python
+source archive and in the upstream license resource.
 
-This is the GNU General Public License version 2. See the complete official text:
+Official text:
 https://www.gnu.org/licenses/old-licenses/gpl-2.0.txt
+
+This file is a reference only and is not a substitute for the full license.
