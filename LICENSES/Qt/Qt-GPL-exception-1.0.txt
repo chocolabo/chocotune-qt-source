@@ -1,0 +1,6 @@
+Qt GPL Exception version 1.0
+
+This is the Qt GPL Exception version 1.0. The canonical text is distributed by the Qt for Python source repository:
+https://github.com/pyside/pyside-setup/tree/6.12.1/LICENSES
+
+Use the exact exception text bundled with the corresponding Qt for Python source release.
