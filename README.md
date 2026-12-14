@@ -45,10 +45,7 @@ version is the same.
 
 ## License documents
 
-The `LICENSES/Qt/` directory contains reference license and attribution
-documents for Qt-related components. The authoritative license terms are
-those accompanying the exact source and binary distributions. Always inspect
-the corresponding release assets and upstream Qt/PySide6 source archives.
+The `LICENSES/Qt/` directory contains links and attribution documents for Qt-related components. The abbreviated files in this directory are **not complete copies of the license texts** and must not be treated as substitutes for the official license documents. The complete, version-matched license texts are included in the corresponding Qt/PySide6 source archives and their `LICENSES` directories. Always inspect the exact release assets and upstream source archives.
 
 ## Important
 
