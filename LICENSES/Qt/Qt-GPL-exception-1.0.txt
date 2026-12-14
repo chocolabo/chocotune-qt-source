@@ -1,6 +1,13 @@
-Qt GPL Exception version 1.0
+# Qt GPL Exception 1.0
 
-This is the Qt GPL Exception version 1.0. The canonical text is distributed by the Qt for Python source repository:
+The Qt GPL Exception 1.0 is published by The Qt Company. The official
+version-specific text is included in the Qt for Python source archive.
+
+For the Qt 6.12.1 / Qt for Python 6.12.1 source used by ChocoTune, see:
 https://github.com/pyside/pyside-setup/tree/6.12.1/LICENSES
 
-Use the exact exception text bundled with the corresponding Qt for Python source release.
+The corresponding Qt documentation is:
+https://doc.qt.io/qt-6/qt-gpl-exception-1-0.html
+
+This file is a reference only and is not a replacement for the complete text
+in the matching upstream source archive.
