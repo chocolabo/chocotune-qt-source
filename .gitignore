@@ -1,0 +1,8 @@
+# Local archives and temporary build files
+*.tar.xz
+*.zip
+*.7z
+*.sha256
+*.log
+.DS_Store
+Thumbs.db
