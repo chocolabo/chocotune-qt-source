@@ -15,15 +15,17 @@ architecture of the binary you received:
 - [All corresponding-source releases](https://github.com/chocolabo/chocotune-qt-source/releases)
 
 Each source release is tied to a specific ChocoTune binary build. Read its
-`README.txt`, `SHA256SUMS.txt`, and `BINARY-MANIFEST.txt` before using the
-archives.
+`README.txt`, `QT_REPLACEMENT_GUIDE.md`, `SHA256SUMS.txt`, and
+`BINARY-MANIFEST.txt` before using the archives.
 
 The source release assets are expected to include:
 
 - Complete Qt source archive for the exact Qt version used by the binary.
 - Qt for Python source archive, including PySide6 and Shiboken6.
 - `README.txt` with version and source-origin information.
-- `SHA256SUMS.txt` with archive and manifest checksums.
+- `QT_REPLACEMENT_GUIDE.md` with the matching build configuration and
+  shared-library replacement/verification procedure.
+- `SHA256SUMS.txt` with source archive, manifest, and documentation checksums.
 - `BINARY-MANIFEST.txt` identifying the corresponding binary and the exact
   Qt/PySide6/Shiboken runtime files, versions, and hashes.
 
